@@ -1,6 +1,6 @@
 {
   "version": 2,
   "name": "it-audit-cft",
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false
 }
